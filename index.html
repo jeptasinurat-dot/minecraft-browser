@@ -1,1 +1,41 @@
-apakah kamu bisa baca?
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="minecraft-logo">
+            <span>M</span><span>I</span><span>N</span><span>E</span><span>C</span><span>R</span><span>A</span><span>F</span><span>T</span>
+        </div>
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- Main Menu -->
+    <div id="main-menu" class="hidden">
+        <div class="menu-background"></div>
+        <div class="menu-content">
+            <h1 class="menu-title">MINECRAFT</h1>
+            <div class="menu-buttons">
+                <button id="play-btn" class="menu-button">Play</button>
+                <button id="exit-btn" class="menu-button">Exit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="hidden">
+        <div class="game-message">
+            <h1>Game Started!</h1>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
